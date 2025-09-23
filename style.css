@@ -41,7 +41,7 @@ body{
 .krest-1 {
     transform: translate(15px, 0) rotate(45deg);
 }
-.kreast-2 {
+.krest-2 {
     transform: translate(-22px, 0) rotate(-45deg);
 }
 
@@ -82,6 +82,7 @@ body{
 
 .mark-choose input{
     visibility: hidden;
+    
 }
 
 label{
@@ -89,17 +90,71 @@ label{
     height: 100%; 
 }
 
-
-label:сhecked{
-    background-color: silver;
-    
+.changed_radio{
+    position: relative;
+    display: inline-block;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: -20px;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    transition: all 0.3s;
 }
 
+.changed_radio:hover{
+    position: relative;
+    background-color: #A8BFC9;
+    opacity: 0.05;
+}
+
+.changed_radio:hover .circult-2{
+    border-color: #1A2A33;
+    position: absolute;
+} 
+
+
+
+.krest-3{
+    transform: translateX(18.5px) rotate(45deg);
+    background-color: #A8BFC9;
+}
+
+.krest-4{
+    transform: translateX(-18.5px) rotate(-45deg);
+    background-color: #A8BFC9;
+}
+.changed_radio:hover .krest-3,
+.changed_radio:hover .krest-4{
+    background-color: #1A2A33;
+}
+input[type = "radio"]:checked ~ .changed_radio{
+    background-color: #A8BFC9;
+}
+
+input[type="radio"]:checked + .changed_radio .circult-2 {
+border-color: #1A2A33;
+}
+input[type="radio"]:checked + .changed_radio .krest-3,
+input[type="radio"]:checked + .changed_radio .krest-4 {
+background-color: #1A2A33;
+}
+.circult-2{
+    width: 32px;
+    height: 32px;
+    border: solid 10px #A8BFC9;
+    border-radius: 50%;
+    box-sizing: border-box;
+}
 
 .content__btns{
     display: flex;
     flex-direction: column;
     gap: 20px;
+    
 }
 
 .content__btns input[type = "button"]{
@@ -107,7 +162,10 @@ label:сhecked{
     height: 60px;
     border: none;
     border-radius: 15px;
-    
+    transition: all 0.3s;
+    font-size: 20px;
+    font-weight: bold;
+    color: #1A2A33;
 }
 
 .content__btns input[type = "button"]:first-child{
@@ -115,8 +173,15 @@ label:сhecked{
     box-shadow: 0 7px #cc8b13;
 }
 
+.content__btns input[type = "button"]:first-child:hover{
+    background-color: #FFC860;
+}
+
 .content__btns input[type = "button"]:last-child{
     background-color: var(--light-blue);
     box-shadow: 0 7px #118c87;
 }
 
+.content__btns input[type = "button"]:last-child:hover{
+    background-color: #65E9E4;
+}

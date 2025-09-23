@@ -12,16 +12,23 @@
 </head>
 <body>
     <div class = "content">
-        <div class="content_logo logo">
+        <div class="content__logo logo">
         <div class="krest krest-1"></div>
-        <div class="krest kreast-2"></div>
+        <div class="krest krest-2"></div>
         <div class="circult"></div>
     </div>
     <div class="content__player-mark">
-        <p>PICK PLAYER 1’S MARK</p>
+        <p style = "font-weight: bold;">PICK PLAYER 1’S MARK</p>
         <div class="mark-choose">
-            <label for="krest"><div class="radio"><input type="radio" name="tic-tac" id="krest"></div></label>
-            <label for="nol"><div class="radio"><input type="radio" name="tic-tac" id="nol"></div></label>
+            <label for="krestik"><input type="radio" name="tic-tac" id="krestik"><span class = "changed_radio">
+                <div class="krest krest-3"></div>
+                <div class="krest krest-4"></div>
+            </span>
+            
+            </label>
+            <label for="nol"><input type="radio" name="tic-tac" id="nol"><span class = "changed_radio">
+                <div class=" circult-2"></div>
+            </span></label>
         </div>
         <p>REMEMBER : X GOES FIRST</p>
     </div>
@@ -30,5 +37,5 @@
         <input type="button" value="NEW GAME (VS PLAYER)">
     </div>
     </div>
-</body>
+</body>               
 </html>
