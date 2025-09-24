@@ -19,8 +19,8 @@ body{
 .content{
     display: flex;
     flex-direction: column;
-    gap: 40px;
-    width: 460px;
+    gap: 19px;
+    width: 460px;        
 }
 
 .logo {
@@ -118,14 +118,21 @@ body{
     display: flex;
     align-items: center;
     justify-content: center;
+    box-shadow: 0 5px #6b8997;
+    top: 0;
 }
+.heading:hover{
+    background-color: #dbe8ed;
+}
+
 
 .playground{
     display: grid;
+    width: 100%;
     grid-template-areas: "card card card"
                         "card card card"
                         "card card card";
-                        gap: 20px;
+    gap: 20px;
 }
 
 
@@ -135,4 +142,73 @@ body{
     background-color: #1f3641;
     border-radius: 15px;
     box-shadow: 0 5px #10212a;
+}
+
+.score{
+    width: 100%;
+    height: 72px;
+    display: flex;
+    gap: 20px;
+}
+
+.score__count{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    width: 140px;
+    height: 100%;
+    border-radius: 15px;
+    color: #1A2A33;
+}
+
+.score__count:first-child{
+    background-color: #31C3BD;
+}
+
+.score__count:nth-child(2){
+    background-color: #A8BFC9;
+}
+
+.score__count:last-child{
+    background-color: #F2B137;
+}
+
+.score__count p{
+    margin: 0;
+}
+
+.score__count p:first-child{
+    font-size: 14px;
+}
+
+.score__count p:last-child{
+    font-weight: bold;
+    font-size: 24px;
+}
+
+a{
+    text-decoration: none;
+}
+
+@media (max-width: 460px){
+    .content{
+        width: 328px;
+        
+    }
+
+    .card{
+        width: 96px;
+        height: 96px;
+
+    }
+
+    .score{
+        height: 64px;
+    }
+
+    .score-count{
+        width: 96px;
+    }
+    
 }
